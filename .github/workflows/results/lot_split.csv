@@ -1,0 +1,51 @@
+lot,category,target,set,cv_fold
+1,Defect-free,0,development,1
+2,Defect-free,0,development,2
+3,Defect-free,0,holdout,0
+4,Defect-free,0,development,1
+5,Defect-free,0,development,3
+6,Defect-free,0,holdout,0
+7,Defect-free,0,development,3
+8,Defect-free,0,holdout,0
+9,Defect-free,0,development,2
+10,Defect-free,0,holdout,0
+11,Defect-free,0,development,1
+12,Defect-free,0,holdout,0
+13,Defect-free,0,development,2
+14,Defect-free,0,holdout,0
+15,Defect-free,0,development,3
+16,Defect-free,0,development,1
+17,Defect-free,0,development,2
+18,Defect-free,0,holdout,0
+19,Defect-free,0,development,1
+20,Defect-free,0,holdout,0
+21,Defect-free,0,development,2
+22,Defect-free,0,development,3
+23,Defect-free,0,development,3
+24,Defect-free,0,holdout,0
+25,Defect-free,0,holdout,0
+26,Bitten,1,development,1
+27,Bitten,1,development,3
+28,Bitten,1,development,2
+29,Bitten,1,holdout,0
+30,Bitten,1,holdout,0
+31,Vinegar,1,development,3
+32,Vinegar,1,holdout,0
+33,Vinegar,1,development,1
+34,Vinegar,1,development,2
+35,Vinegar,1,holdout,0
+36,Drill bit,1,development,3
+37,Drill bit,1,holdout,0
+38,Drill bit,1,development,2
+39,Drill bit,1,development,1
+40,Drill bit,1,holdout,0
+41,Discolored,1,holdout,0
+42,Discolored,1,development,1
+43,Discolored,1,development,3
+44,Discolored,1,development,2
+45,Discolored,1,holdout,0
+46,Black,1,development,2
+47,Black,1,holdout,0
+48,Black,1,development,1
+49,Black,1,holdout,0
+50,Black,1,development,3

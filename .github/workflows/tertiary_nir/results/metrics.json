@@ -1,0 +1,138 @@
+{
+  "source": "https://doi.org/10.17632/nz2fr76trm.3",
+  "seed": 4392,
+  "samples": 64,
+  "wavenumbers": 2001,
+  "wavenumber_range_cm1": [
+    4000.0,
+    12000.0
+  ],
+  "target_range_points": [
+    80.0,
+    88.0
+  ],
+  "replicates_per_sample_and_stage": 3,
+  "development_samples": 48,
+  "holdout_samples": 16,
+  "holdout_ids": [
+    2,
+    3,
+    4,
+    12,
+    21,
+    22,
+    34,
+    41,
+    42,
+    45,
+    47,
+    48,
+    54,
+    55,
+    62,
+    63
+  ],
+  "selected_spectral_model": "snv_pca_ridge",
+  "model_names": {
+    "median": "Медиана",
+    "pls6": "PLS (6 компонент)",
+    "snv_pls6": "SNV + PLS (6 компонент)",
+    "snv_pca_ridge": "SNV + PCA + Ridge"
+  },
+  "stage_names": {
+    "green": "Зелёный кофе",
+    "roasted": "Обжаренный кофе"
+  },
+  "holdout": [
+    {
+      "stage": "green",
+      "model": "median",
+      "cv_mae_points": 1.5204166666666667,
+      "mae_points": 1.2443750000000007,
+      "rmse_points": 1.5686080613078597,
+      "r2": -0.3334137747449968,
+      "n": 16
+    },
+    {
+      "stage": "green",
+      "model": "pls6",
+      "cv_mae_points": 1.9277252394165054,
+      "mae_points": 1.491109042135121,
+      "rmse_points": 1.8818482084439863,
+      "r2": -0.9191337010007619,
+      "n": 16
+    },
+    {
+      "stage": "green",
+      "model": "snv_pls6",
+      "cv_mae_points": 1.8539581639872005,
+      "mae_points": 1.463840710970313,
+      "rmse_points": 1.7601171301987153,
+      "r2": -0.6788782061498608,
+      "n": 16
+    },
+    {
+      "stage": "green",
+      "model": "snv_pca_ridge",
+      "cv_mae_points": 1.5791450438345553,
+      "mae_points": 1.4301830515980845,
+      "rmse_points": 1.6817122057758376,
+      "r2": -0.5326373487827225,
+      "n": 16
+    },
+    {
+      "stage": "roasted",
+      "model": "median",
+      "cv_mae_points": 1.5204166666666667,
+      "mae_points": 1.2443750000000007,
+      "rmse_points": 1.5686080613078597,
+      "r2": -0.3334137747449968,
+      "n": 16
+    },
+    {
+      "stage": "roasted",
+      "model": "pls6",
+      "cv_mae_points": 1.5325424342966392,
+      "mae_points": 1.5531180791205053,
+      "rmse_points": 2.1450128032996054,
+      "r2": -1.4934222446704362,
+      "n": 16
+    },
+    {
+      "stage": "roasted",
+      "model": "snv_pls6",
+      "cv_mae_points": 1.4185730909473875,
+      "mae_points": 1.9366451456743459,
+      "rmse_points": 2.518513570217111,
+      "r2": -2.437357022190486,
+      "n": 16
+    },
+    {
+      "stage": "roasted",
+      "model": "snv_pca_ridge",
+      "cv_mae_points": 1.4192499778641041,
+      "mae_points": 1.3212149776464708,
+      "rmse_points": 1.7395534567430249,
+      "r2": -0.6398782679902484,
+      "n": 16
+    }
+  ],
+  "cv_mae_pooled_by_model": {
+    "median": 1.5204166666666667,
+    "pls6": 1.7301338368565722,
+    "snv_pca_ridge": 1.4991975108493298,
+    "snv_pls6": 1.636265627467294
+  },
+  "green_minus_roasted_mae_points": 0.10896807395161368,
+  "green_minus_roasted_95_ci_points": [
+    -0.2710609211540389,
+    0.5024407435133588
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "openpyxl": "3.1.5"
+  }
+}

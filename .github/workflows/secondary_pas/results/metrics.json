@@ -1,0 +1,143 @@
+{
+  "source": "https://doi.org/10.1016/j.dib.2018.08.013",
+  "audit": {
+    "original_spectra": 154,
+    "kept_spectra": 152,
+    "channels": 1763,
+    "controls": 4,
+    "mixtures": 148,
+    "selection_groups": 25,
+    "excluded_duplicate_labels": [
+      "40AR20_12"
+    ],
+    "excluded_xls_columns_1based": [
+      88,
+      138
+    ],
+    "missing_table2_after_exclusion": [
+      "40AR20_12",
+      "40AR50_12"
+    ],
+    "max_axis_recovery_error_cm1": 7.673099048588483e-06,
+    "axis_min_cm1": 599.79634,
+    "axis_max_cm1": 3997.99942,
+    "largest_table2_label_difference_pp": 1.833999999999989,
+    "table2_disagreements_gt_0_15_pp": 53,
+    "file_sha256": "83b41868061a56a48eeae22976f31722490f64ffa7453bb476e3b981c6c06a65"
+  },
+  "seed": 4392,
+  "training_groups": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    24,
+    25
+  ],
+  "test_groups": [
+    1,
+    4,
+    11,
+    19,
+    23
+  ],
+  "training_spectra": 118,
+  "test_spectra": 30,
+  "model_names": {
+    "median": "Медиана",
+    "pls6": "PLS (6 компонент)",
+    "snv_pls6": "SNV + PLS (6 компонент)"
+  },
+  "selected_model": "pls6",
+  "holdout": [
+    {
+      "model": "median",
+      "cv_mae_pp": 8.960236363636364,
+      "mae_pp": 8.7398,
+      "rmse_pp": 10.933042485968853,
+      "r2": -0.5065068975259843,
+      "n": 30
+    },
+    {
+      "model": "pls6",
+      "cv_mae_pp": 4.729062295029124,
+      "mae_pp": 7.071733370737906,
+      "rmse_pp": 9.148226555518264,
+      "r2": -0.054782402398545704,
+      "n": 30
+    },
+    {
+      "model": "snv_pls6",
+      "cv_mae_pp": 5.332602176429198,
+      "mae_pp": 8.596757764691,
+      "rmse_pp": 10.556114318062553,
+      "r2": -0.40442070149071596,
+      "n": 30
+    }
+  ],
+  "mae_cluster_bootstrap_interval": [
+    4.54522579411791,
+    9.637226641478637
+  ],
+  "recipe_check": [
+    {
+      "recipe_pct": 20,
+      "n": 15,
+      "model_mae_pp": 3.0389066773788924,
+      "recipe_only_mae_pp": 1.2820000000000022
+    },
+    {
+      "recipe_pct": 40,
+      "n": 15,
+      "model_mae_pp": 11.10456006409692,
+      "recipe_only_mae_pp": 2.5712000000000046
+    }
+  ],
+  "alternative_table2_mae_pp": 7.112200037404572,
+  "minimum_target_pct": 8.572000000000001,
+  "maximum_target_pct": 39.76,
+  "control_predictions": [
+    {
+      "sample": "A100",
+      "defects_pct": 0.0,
+      "predicted_pct": 13.384269158334302
+    },
+    {
+      "sample": "AR20",
+      "defects_pct": 0.0,
+      "predicted_pct": 8.189101736751688
+    },
+    {
+      "sample": "AR50",
+      "defects_pct": 0.0,
+      "predicted_pct": 14.734513217643633
+    },
+    {
+      "sample": "R100",
+      "defects_pct": 0.0,
+      "predicted_pct": 23.519777782266345
+    }
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "xlrd": "2.0.1",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  }
+}

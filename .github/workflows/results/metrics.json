@@ -1,0 +1,265 @@
+{
+  "seed": 4392,
+  "audit": {
+    "spectra": 100,
+    "independent_lots": 50,
+    "channels": 900,
+    "wavenumber_min": 648.556784,
+    "wavenumber_max": 3999.433499,
+    "axis_step": 3.727337999999918,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "duplicate_spectra": 0,
+    "intensity_min": -0.013245,
+    "intensity_max": 0.408103
+  },
+  "development_lots": 30,
+  "holdout_lots": 20,
+  "selected_model": "snv_logistic",
+  "transfer_model": "snv_logistic",
+  "model_names": {
+    "majority": "Частый класс",
+    "raw_logistic": "PCA + логистическая",
+    "snv_logistic": "SNV + PCA + логистическая",
+    "snv_svm": "SNV + PCA + SVM"
+  },
+  "holdout": [
+    {
+      "model": "majority",
+      "cv_balanced_accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "tn": 20,
+      "fp": 0,
+      "fn": 20,
+      "tp": 0,
+      "spectra": 40
+    },
+    {
+      "model": "raw_logistic",
+      "cv_balanced_accuracy": 0.7833333333333333,
+      "balanced_accuracy": 0.85,
+      "precision": 0.85,
+      "recall": 0.85,
+      "f1": 0.85,
+      "roc_auc": 0.8174999999999999,
+      "tn": 17,
+      "fp": 3,
+      "fn": 3,
+      "tp": 17,
+      "spectra": 40
+    },
+    {
+      "model": "snv_logistic",
+      "cv_balanced_accuracy": 0.9500000000000001,
+      "balanced_accuracy": 0.925,
+      "precision": 0.8695652173913043,
+      "recall": 1.0,
+      "f1": 0.9302325581395349,
+      "roc_auc": 0.9775,
+      "tn": 17,
+      "fp": 3,
+      "fn": 0,
+      "tp": 20,
+      "spectra": 40
+    },
+    {
+      "model": "snv_svm",
+      "cv_balanced_accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.975,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "roc_auc": 1.0,
+      "tn": 19,
+      "fp": 1,
+      "fn": 0,
+      "tp": 20,
+      "spectra": 40
+    }
+  ],
+  "stage_transfer": [
+    {
+      "fit_stage": "Green",
+      "test_stage": "Green",
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "tn": 10,
+      "fp": 0,
+      "fn": 0,
+      "tp": 10,
+      "spectra": 20
+    },
+    {
+      "fit_stage": "Green",
+      "test_stage": "Roasted",
+      "balanced_accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "roc_auc": 0.97,
+      "tn": 0,
+      "fp": 10,
+      "fn": 0,
+      "tp": 10,
+      "spectra": 20
+    },
+    {
+      "fit_stage": "Roasted",
+      "test_stage": "Green",
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.9099999999999999,
+      "tn": 10,
+      "fp": 0,
+      "fn": 10,
+      "tp": 0,
+      "spectra": 20
+    },
+    {
+      "fit_stage": "Roasted",
+      "test_stage": "Roasted",
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "tn": 10,
+      "fp": 0,
+      "fn": 0,
+      "tp": 10,
+      "spectra": 20
+    }
+  ],
+  "selected_bootstrap_ci": [
+    0.85,
+    1.0
+  ],
+  "selected_errors": [
+    {
+      "lot": 24,
+      "stage": "Green",
+      "category": "Defect-free",
+      "target": 0,
+      "prediction": 1,
+      "decision_score": 0.35911353212262126
+    },
+    {
+      "lot": 6,
+      "stage": "Roasted",
+      "category": "Defect-free",
+      "target": 0,
+      "prediction": 1,
+      "decision_score": 0.7434499669360479
+    },
+    {
+      "lot": 10,
+      "stage": "Roasted",
+      "category": "Defect-free",
+      "target": 0,
+      "prediction": 1,
+      "decision_score": 1.5924722279057164
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Bitten",
+      "stage": "Green",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Bitten",
+      "stage": "Roasted",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Black",
+      "stage": "Green",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Black",
+      "stage": "Roasted",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Defect-free",
+      "stage": "Green",
+      "spectra": 10,
+      "correct": 9
+    },
+    {
+      "category": "Defect-free",
+      "stage": "Roasted",
+      "spectra": 10,
+      "correct": 8
+    },
+    {
+      "category": "Discolored",
+      "stage": "Green",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Discolored",
+      "stage": "Roasted",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Drill bit",
+      "stage": "Green",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Drill bit",
+      "stage": "Roasted",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Vinegar",
+      "stage": "Green",
+      "spectra": 2,
+      "correct": 2
+    },
+    {
+      "category": "Vinegar",
+      "stage": "Roasted",
+      "spectra": 2,
+      "correct": 2
+    }
+  ],
+  "demo": {
+    "model": "snv_logistic",
+    "prediction": "defect",
+    "decision_score": 1.0355292507975304,
+    "lot": 29,
+    "stage": "Green",
+    "truth": "defect",
+    "invalid_input_error": "В CSV отсутствуют столбцы: intensity."
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.8"
+  }
+}

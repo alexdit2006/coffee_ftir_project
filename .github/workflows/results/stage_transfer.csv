@@ -1,0 +1,5 @@
+fit_stage,test_stage,balanced_accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp,spectra
+Green,Green,1.0,1.0,1.0,1.0,1.0,10,0,0,10,20
+Green,Roasted,0.5,0.5,1.0,0.6666666666666666,0.97,0,10,0,10,20
+Roasted,Green,0.5,0.0,0.0,0.0,0.9099999999999999,10,0,10,0,20
+Roasted,Roasted,1.0,1.0,1.0,1.0,1.0,10,0,0,10,20
